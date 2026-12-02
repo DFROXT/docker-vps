@@ -9,7 +9,7 @@ service ssh start || /usr/sbin/sshd
 mkdir -p /root/.config/ngrok
 cat > /root/.config/ngrok/ngrok.yml << 'NGROK'
 version: "2"
-authtoken: 3KOdD05AzF7RPpy2U4Xt7mB6b1I_3idM61fAZATkqcYBg7jSz
+authtoken: 2qemlkWYtoHWjZJNT5cjdmJXH3n_6diF7ZQq3Uietkua8M1d
 tunnels:
   ssh:
     proto: tcp
